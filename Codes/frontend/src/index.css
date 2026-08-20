@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.form-input {
+  @apply w-full px-3 py-1.5 rounded-sm text-black placeholder-gray-400
+         bg-white/10 backdrop-blur-lg border border-black/20
+         focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+}
